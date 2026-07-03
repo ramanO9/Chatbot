@@ -1,0 +1,5 @@
+Can you build a simple Gemini AI chatbot using Python and Streamlit?
+
+The chat window should look clean and modern with user/AI messages, a text box to type, and a 'Thinking...' spinner. Also add a button to clear the chat.
+
+Make sure the API key is loaded securely from a config file rather than putting it directly in the code. Please include setup instructions and a list of packages to install. Thanks!
