@@ -181,8 +181,23 @@ if user_prompt := st.chat_input("Ask Gemini anything..."):
     st.session_state.messages.append({"role": "user", "content": user_prompt})
     
     # Retrieve API key from environment variable
-    api_key = os.getenv("GEMINI_API_KEY", "")
+
+
+
+
+    #api_key = os.getenv("GEMINI_API_KEY", "")
     
+    api_key = os.getenv("GEMINI_API_KEY")
+
+    if not api_key:
+        try:
+            api_key = st.secrets["GEMINI_API_KEY"]
+        except Exception:
+            api_key = ""
+    
+
+
+
     # Check if API Key is available
     if not api_key:
         with st.chat_message("assistant"):
